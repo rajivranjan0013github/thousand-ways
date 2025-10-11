@@ -167,7 +167,7 @@ export default function TermsOfService() {
                 <p>CIN: U62099BR2023PTC063443</p>
                 <p>Dariyapur, Bodh Gaya, Bihar 824237, India</p>
                 <p>Phone: +91 9942000425</p>
-                <p>Email: thousandways.help@gmail.com</p>
+                <p>Email: admin@thethousandways.com</p>
               </div>
             </section>
           </div>

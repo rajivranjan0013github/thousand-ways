@@ -210,10 +210,10 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold text-base md:text-lg mb-1">Email</h3>
                       <a
-                        href="mailto:thousandways.help@gmail.com"
+                        href="mailto:admin@thethousandways.com"
                         className="text-gray-600 hover:text-emerald-600 transition-colors text-sm md:text-base"
                       >
-                        thousandways.help@gmail.com
+                        admin@thethousandways.com
                       </a>
                     </div>
                   </div>
@@ -372,7 +372,7 @@ export default function ContactPage() {
                   className="w-full sm:w-auto text-white border-white hover:bg-white hover:text-emerald-600 bg-transparent"
                   asChild
                 >
-                  <a href="mailto:thousandways.help@gmail.com">
+                  <a href="mailto:admin@thethousandways.com">
                     <Mail className="mr-2 h-4 w-4" />
                     Email Us
                   </a>

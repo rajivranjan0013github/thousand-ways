@@ -740,10 +740,10 @@ export default function HomePage() {
                 </div>
                 <h3 className="text-xl font-semibold">Email</h3>
                 <a
-                  href="mailto:thousandways.help@gmail.com"
+                  href="mailto:admin@thethousandways.com"
                   className="text-gray-600 hover:text-emerald-600 transition-colors"
                 >
-                  thousandways.help@gmail.com
+                  admin@thethousandways.com
                 </a>
               </div>
             </div>
@@ -786,8 +786,8 @@ export default function HomePage() {
               <div className="space-y-2 text-sm md:text-base text-gray-300">
                 <div className="flex items-start space-x-2">
                   <span className="font-medium">Email:</span>
-                  <a href="mailto:thousandways.help@gmail.com" className="hover:text-emerald-400 transition-colors">
-                    thousandways.help@gmail.com
+                  <a href="mailto:admin@thethousandways.com" className="hover:text-emerald-400 transition-colors">
+                    admin@thethousandways.com
                   </a>
                 </div>
                 <div className="flex items-start space-x-2">
